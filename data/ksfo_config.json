@@ -1,0 +1,13 @@
+{
+  "icao": "KSFO",
+  "name": "San Francisco International",
+  "center": { "lat": 37.6213, "lon": -122.3790 },
+  "base_epoch": 1700000000.0,
+  "transcript_start_time": "09:00:00",
+  "runways": [
+    { "id": "28L", "threshold_lat": 37.6157, "threshold_lon": -122.3571 },
+    { "id": "28R", "threshold_lat": 37.6090, "threshold_lon": -122.3571 },
+    { "id": "01L", "threshold_lat": 37.6036, "threshold_lon": -122.3848 },
+    { "id": "01R", "threshold_lat": 37.6036, "threshold_lon": -122.3728 }
+  ]
+}
