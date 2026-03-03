@@ -1,0 +1,53 @@
+[09:00:05] GND: SWA1234, San Francisco ground, taxi to runway 28L via Alpha, Bravo.
+[09:00:12] SWA1234: Taxi to runway 28L via Alpha, Bravo, SWA1234.
+[09:00:18] GND: UAL890, taxi to runway 28R via Charlie.
+[09:00:25] UAL890: Taxi to 28R via Charlie, UAL890.
+[09:00:33] GND: DAL55, taxi to runway 28L via Alpha.
+[09:00:40] DAL55: Taxi to 28L, DAL55.
+[09:00:48] GND: AAL402, taxi to runway 01R via Echo, Foxtrot.
+[09:00:55] AAL402: Taxi to runway 01R via Echo, Foxtrot, AAL402.
+[09:01:02] GND: SKW3291, taxi to runway 01L via Kilo.
+[09:01:08] SKW3291: Taxi to 01L, SKW3291.
+[09:01:15] GND: N731YP, taxi to runway 28L via Alpha.
+[09:01:20] N731YP: Taxi to 28L, November seven three one Yankee Papa.
+[09:01:28] TWR: SWA1234, hold short of runway 28L.
+[09:01:33] SWA1234: Hold short 28L, SWA1234.
+[09:01:40] TWR: UAL890, hold short of runway 28R.
+[09:01:45] UAL890: Hold short 28R, UAL890.
+[09:01:52] GND: N5219A, taxi to runway 28R via Bravo, Charlie.
+[09:01:58] N5219A: Taxi to 28R via Bravo, Charlie, November five two one nine Alpha.
+[09:02:05] TWR: SWA1234, runway 28L, line up and wait.
+[09:02:10] SWA1234: Line up and wait, runway 28L, SWA1234.
+[09:02:15] TWR: Traffic alert, bird activity reported south of the field.
+[09:02:20] TWR: AAL402, hold short of runway 01R.
+[09:02:25] AAL402: Hold short 01R, AAL402.
+[09:02:32] TWR: SWA1234, runway 28L, cleared for takeoff, winds 280 at 12.
+[09:02:37] SWA1234: Cleared for takeoff 28L, SWA1234.
+[09:02:42] TWR: SKW3291, hold short of runway 01L.
+[09:02:47] SKW3291: Hold short 01L, SKW3291.
+[09:02:52] APP: DAL217, San Francisco approach, number 1 traffic is a 737 on short final.
+[09:02:58] DAL217: Looking for traffic, DAL217.
+[09:03:05] TWR: UAL890, runway 28R, line up and wait.
+[09:03:10] UAL890: Line up and wait, 28R, UAL890.
+[09:03:15] TWR: DAL217, runway 28R, cleared to land.
+[09:03:20] DAL217: Cleared to land 28R, DAL217.
+[09:03:25] TWR: SWA1234, contact departure on 120.9.
+[09:03:30] SWA1234: Departure 120.9, so long, SWA1234.
+[09:03:35] TWR: AAL402, runway 01R, line up and wait.
+[09:03:40] AAL402: Line up and wait 01R, AAL402.
+[09:03:45] TWR: UAL890, runway 28R, cleared for takeoff, winds 290 at 10.
+[09:03:50] UAL890: Cleared for takeoff 28R, UAL890.
+[09:03:55] TWR: Attention all aircraft, ATIS information Bravo is current.
+[09:04:00] TWR: DAL55, hold short of runway 28L.
+[09:04:05] DAL55: Hold short 28L, DAL55.
+[09:04:10] TWR: AAL402, runway 01R, cleared for takeoff.
+[09:04:15] AAL402: Cleared for takeoff 01R, AAL402.
+[09:04:20] TWR: DAL217, go around, traffic on runway.
+[09:04:25] DAL217: Going around, DAL217.
+[09:04:30] TWR: N731YP, hold short of runway 28L.
+[09:04:35] N731YP: Hold short 28L, N731YP.
+[09:04:40] APP: DAL217, number 2 traffic, follow the 737 on downwind.
+[09:04:45] DAL217: Number 2, looking for traffic, DAL217.
+[09:04:50] TWR: SKW3291, runway 01L, line up and wait.
+[09:04:55] SKW3291: Line up and wait 01L, SKW3291.
+[09:05:00] TWR: SKW3291, runway 01L, cleared for takeoff, winds 010 at 8.
