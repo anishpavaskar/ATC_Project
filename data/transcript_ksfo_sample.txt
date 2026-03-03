@@ -23,6 +23,7 @@
 [09:02:25] AAL402: Hold short 01R, AAL402.
 [09:02:32] TWR: SWA1234, runway 28L, cleared for takeoff, winds 280 at 12.
 [09:02:37] SWA1234: Cleared for takeoff 28L, SWA1234.
+[09:02:38] GND: Standby, let me get the sequence for you.
 [09:02:42] TWR: SKW3291, hold short of runway 01L.
 [09:02:47] SKW3291: Hold short 01L, SKW3291.
 [09:02:52] APP: DAL217, San Francisco approach, number 1 traffic is a 737 on short final.
